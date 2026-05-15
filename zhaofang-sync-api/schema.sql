@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS sync_snapshots (
+	id TEXT PRIMARY KEY,
+	db_json TEXT NOT NULL,
+	updated_at TEXT NOT NULL,
+	device_id TEXT,
+	created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

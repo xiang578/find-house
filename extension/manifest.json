@@ -1,0 +1,58 @@
+{
+   "action": {
+      "default_icon": {
+         "19": "img/icon-19.png",
+         "38": "img/icon-38.png"
+      },
+      "default_popup": "popup/popup.html",
+      "default_title": "找房联盟（本地）"
+   },
+   "author": "Yao",
+   "background": {
+      "service_worker": "js/background.js"
+   },
+   "content_scripts": [ {
+      "css": [ "css/custom.css" ],
+      "js": [ "js/t/jquery.min.js", "js/t/jquery.xpath.min.js", "js/t/jquery.dateFormat.min.js", "js/common.js", "js/t/bootstrap.min.js", "js/wiwj/xiaoqu-details.js" ],
+      "matches": [ "*://*.5i5j.com/xiaoqu/*.html" ],
+      "run_at": "document_end"
+   }, {
+      "css": [ "css/custom.css" ],
+      "js": [ "js/t/jquery.min.js", "js/t/jquery.xpath.min.js", "js/t/jquery.dateFormat.min.js", "js/common.js", "js/t/bootstrap.min.js", "js/wiwj/ershoufang-list.js" ],
+      "matches": [ "*://*.5i5j.com/xq-ershoufang/*/", "*://*.5i5j.com/ershoufang/*" ],
+      "run_at": "document_end"
+   }, {
+      "css": [ "css/custom.css" ],
+      "js": [ "js/t/jquery.min.js", "js/t/jquery.xpath.min.js", "js/t/jquery.dateFormat.min.js", "js/common.js", "js/t/bootstrap.min.js", "js/wiwj/xiaoqu-list.js" ],
+      "matches": [ "*://*.5i5j.com/xiaoqu/*/", "*://*.5i5j.com/xiaoqu/", "*://*.5i5j.com/xiaoqu/_*?zn=*" ],
+      "run_at": "document_end"
+   }, {
+      "css": [ "css/custom.css" ],
+      "js": [ "js/t/jquery.min.js", "js/t/jquery.xpath.min.js", "js/t/jquery.dateFormat.min.js", "js/common.js", "js/t/bootstrap.min.js", "js/ke/xiaoqu-list.js" ],
+      "matches": [ "*://*.ke.com/xiaoqu/*", "*://*.ke.com/xiaoqu/" ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "js/t/jquery.min.js", "js/t/jquery.xpath.min.js", "js/t/jquery.dateFormat.min.js", "js/t/js.cookie.min.js", "js/common.js", "js/t/bootstrap.min.js", "js/ke/site-list.js" ],
+      "matches": [ "*://*.ke.com/city/" ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "js/t/jquery.min.js", "js/t/jquery.xpath.min.js", "js/t/jquery.dateFormat.min.js", "js/t/js.cookie.min.js", "js/common.js", "js/t/bootstrap.min.js", "js/wiwj/site-list.js" ],
+      "matches": [ "*://*.5i5j.com/*" ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "js/t/jquery.min.js", "js/t/jquery.xpath.min.js", "js/t/jquery.dateFormat.min.js", "js/common.js", "js/t/bootstrap.min.js", "js/ke/ershoufang-list.js" ],
+      "matches": [ "*://*.ke.com/ershoufang/*" ],
+      "run_at": "document_end"
+   } ],
+   "default_locale": "zh_CN",
+   "description": "__MSG_appDescription__",
+   "host_permissions": [ "*://*.5i5j.com/*", "*://*.ke.com/*", "https://zhaofang-sync-api.ryenxx-cloudflare.workers.dev/*", "http://localhost/*", "http://127.0.0.1/*" ],
+   "icons": {
+      "128": "img/icon-128.png",
+      "16": "img/icon-16.png"
+   },
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "permissions": [ "tabs", "storage", "unlimitedStorage" ],
+   "version": "0.3.6"
+}

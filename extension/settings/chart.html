@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	    <title>找房联盟（本地）-你关心的，才有价值</title>
+    <link href="tabler.min.css" rel="stylesheet"/>
+    <script src="/js/common.js"></script>
+    <script src="/js/t/jquery.min.js"></script>
+    <script src="/js/t/jquery-url.min.js"></script>
+    <script src="/js/t/apexcharts.min.js"></script>
+</head>
+
+<body>
+<div class="page">
+    <header class="navbar navbar-expand-md navbar-light d-print-none">
+        <div class="container-xl">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <h1 class="navbar-brand navbar-brand-autodark d-none-navbar-horizontal pe-0 pe-md-3">
+                <a href="."><img src="/img/icon-128.png" width="110" height="32" alt="Tabler"
+	                class="navbar-brand-image"></a>找房联盟（本地） - 你关心的，才有价值
+            </h1>
+            <div class="navbar-nav flex-row order-md-last">
+                <div class="d-none d-md-flex me-3">
+                    <a href="?theme=dark" class="nav-link px-0 hide-theme-dark" title="Enable dark mode"
+                       data-bs-toggle="tooltip" data-bs-placement="bottom">
+                        <!-- Download SVG icon from http://tabler-icons.io/i/moon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24"
+                             stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round"
+                             stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"/>
+                        </svg>
+                    </a>
+                    <a href="?theme=light" class="nav-link px-0 hide-theme-light" title="Enable light mode"
+                       data-bs-toggle="tooltip" data-bs-placement="bottom">
+                        <!-- Download SVG icon from http://tabler-icons.io/i/sun -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24"
+                             stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round"
+                             stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link d-flex lh-1 text-reset p-0" data-bs-toggle="dropdown"
+                       aria-label="Open user menu" aria-expanded="false">
+                        <span class="avatar avatar-sm" style="background-image: url(/img/WechatIMG44.jpeg)"></span>
+                        <div class="d-none d-xl-block ps-2">
+                            <div>Yao</div>
+                            <div class="mt-1 small text-muted">联系作者</div>
+                        </div>
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+                        <a href="#" class="dropdown-item"><img src="/img/WechatQR.jpeg"></a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item">使用反馈请扫码添加微信</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="page-wrapper">
+        <div class="container-xl">
+            <!-- Page title -->
+            <div class="page-header d-print-none">
+                <div class="row g-2 align-items-center">
+                    <script src="/js/common.js"></script>
+                    <div class="col-xl-3 col-lg-3">
+                        <a href="settings.html" class="btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-chevron-left"
+                                 width="24"
+                                 height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+                                 stroke-linecap="round" stroke-linejoin="round">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                <polyline points="15 6 9 12 15 18"></polyline>
+                            </svg>
+                            返回列表
+                        </a>
+                        <a target="_blank" class="btn btn-primary" id="element_one_key_link">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-refresh" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4"></path>
+                                <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4"></path>
+                            </svg>
+                            一键更新</a>
+                    </div>
+                    <div class="col-12 col-md-auto ms-auto d-print-none text-muted mt-1">
+	                        数据来源于网络，保存在本地，仅供参考
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="page-body">
+            <div class="container-xl">
+                <div class="row row-cards">
+                    <div class="col-lg-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h3 class="card-title">挂牌走势<span id="circle-name-price" class="text-red"></span></h3>
+                                <div id="chart" class="chart-lg"></div>
+                                <div id="resultEmpty"
+                                     class="container-xl d-flex flex-column justify-content-center"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card">
+                            <div class="card-body">
+                                <h3 class="card-title">近30日带看走势<span id="circle-name-visit" class="text-red"></span></h3>
+                                <div id="chart-visit" class="chart-lg"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">具体房源<span id="listing-title" class="text-red"></span></h3>
+                                <div class="ms-auto text-muted" id="listing-summary"></div>
+                            </div>
+                            <div class="table-responsive">
+                                <table class="table table-vcenter table-nowrap card-table">
+                                    <thead>
+                                    <tr>
+                                        <th>房源</th>
+                                        <th>来源</th>
+                                        <th class="text-end">总价</th>
+                                        <th class="text-end">单价</th>
+                                        <th>户型/面积</th>
+                                        <th>楼层/朝向</th>
+                                        <th>标签</th>
+                                        <th>抓取</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody id="listing-body"></tbody>
+                                </table>
+                            </div>
+                            <div id="listing-empty" class="card-body text-muted"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<script src="tabler.min.js" defer></script>
+<script src="demo.js" defer></script>
+<script src="chart.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+{
+   "appDescription": {
+      "description": "The description of the extension.",
+      "message": "围绕不动产采集公开页面数据，并将趋势数据保存在本机浏览器本地存储中。"
+   },
+   "appName": {
+      "description": "The name of the extension.",
+      "message": "找房联盟（本地）"
+   },
+   "btnTooltip": {
+      "description": "Tooltip for the button.",
+      "message": "找房联盟（本地）"
+   }
+}

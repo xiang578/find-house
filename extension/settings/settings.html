@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>找房联盟（本地）-你关心的，才有价值</title>
+  <link href="tabler.min.css" rel="stylesheet" />
+  <script src="/js/t/apexcharts.min.js"></script>
+</head>
+
+<body>
+  <div class="page">
+    <header class="navbar navbar-expand-md navbar-light d-print-none">
+      <div class="container-xl">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <h1 class="navbar-brand navbar-brand-autodark d-none-navbar-horizontal pe-0 pe-md-3 text-muted">
+          <a href="."><img src="/img/icon-128.png" width="110" height="32" alt="Tabler"
+	              class="navbar-brand-image"></a>找房联盟（本地） - 你关心的，才有价值
+        </h1>
+        <div class="navbar-nav flex-row order-md-last">
+          <div class="d-none d-md-flex me-3">
+            <a href="?theme=dark" class="nav-link px-0 hide-theme-dark" title="Enable dark mode"
+              data-bs-toggle="tooltip" data-bs-placement="bottom">
+              <!-- Download SVG icon from http://tabler-icons.io/i/moon -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24"
+                stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+              </svg>
+            </a>
+            <a href="?theme=light" class="nav-link px-0 hide-theme-light" title="Enable light mode"
+              data-bs-toggle="tooltip" data-bs-placement="bottom">
+              <!-- Download SVG icon from http://tabler-icons.io/i/sun -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon" width="24" height="24" viewBox="0 0 24 24"
+                stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
+              </svg>
+            </a>
+          </div>
+          <div class="nav-item dropdown">
+            <a href="#" class="nav-link d-flex lh-1 text-reset p-0" data-bs-toggle="dropdown"
+              aria-label="Open user menu" aria-expanded="false">
+              <span class="avatar avatar-sm" style="background-image: url(/img/WechatIMG44.jpeg)"></span>
+              <div class="d-none d-xl-block ps-2">
+                <div>Yao</div>
+                <div class="mt-1 small text-muted">联系作者</div>
+              </div>
+            </a>
+            <script src="/js/sync.js"></script>
+            <script src="/js/common.js"></script>
+            <div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow">
+              <a href="#" class="dropdown-item"><img src="/img/WechatQR.jpeg"></a>
+              <div class="dropdown-divider"></div>
+              <a href="#" class="dropdown-item">使用反馈请扫码添加微信</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="page-wrapper">
+      <div class="container-xl">
+        <!-- Page title -->
+        <div class="page-header d-print-none g-2">
+          <!-- Dashboard -->
+          <div class="row row-deck row-cards">
+            <div class="col-sm-6 col-lg-3">
+              <div class="card">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="subheader">城市</div>
+                    <div class="ms-auto lh-1">
+                      <!-- <div class="dropdown">
+                        <a class="dropdown-toggle text-muted" href="#" data-bs-toggle="dropdown" aria-haspopup="true"
+                          aria-expanded="false">Last 7 days</a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                          <a class="dropdown-item active" href="#">Last 7 days</a>
+                          <a class="dropdown-item" href="#">Last 30 days</a>
+                          <a class="dropdown-item" href="#">Last 3 months</a>
+                        </div>
+                      </div> -->
+                    </div>
+                  </div>
+                  <div class="h1 mb-3" id="countCity"></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="card">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="subheader">小区</div>
+                    <div class="ms-auto lh-1">
+                      <div class="dropdown">累计趋势
+                        <!-- <a class="dropdown-toggle text-muted" href="#" data-bs-toggle="dropdown" aria-haspopup="true"
+                          aria-expanded="false">近 7 日</a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                          <a class="dropdown-item active" href="#">Last 7 days</a>
+                          <a class="dropdown-item" href="#">Last 30 days</a>
+                          <a class="dropdown-item" href="#">Last 3 months</a>
+                        </div> -->
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-baseline">
+                    <div class="h1 mb-3 me-2" id="countCommunity"></div>
+                  </div>
+                </div>
+                <div id="chart-comm" class="chart-sm"></div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="card">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="subheader">价格</div>
+                    <div class="ms-auto lh-1">
+                      <div class="dropdown">7日新增
+                        <!-- <a class="dropdown-toggle text-muted" href="#" data-bs-toggle="dropdown" aria-haspopup="true"
+                          aria-expanded="false">Last 7 days</a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                          <a class="dropdown-item active" href="#">Last 7 days</a>
+                          <a class="dropdown-item" href="#">Last 30 days</a>
+                          <a class="dropdown-item" href="#">Last 3 months</a>
+                        </div> -->
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-baseline">
+                    <div class="h1 mb-3 me-2" id="countPrice"></div>
+                  </div>
+                </div>
+                <div id="chart-prices" class="chart-sm"></div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+              <div class="card">
+                <div class="card-body">
+                  <div class="d-flex align-items-center">
+                    <div class="subheader">热度</div>
+                    <div class="ms-auto lh-1">
+                      <div class="dropdown">7日新增
+                        <!-- <a class="dropdown-toggle text-muted" href="#" data-bs-toggle="dropdown" aria-haspopup="true"
+                          aria-expanded="false">Last 7 days</a>
+                        <div class="dropdown-menu dropdown-menu-end">
+                          <a class="dropdown-item active" href="#">Last 7 days</a>
+                          <a class="dropdown-item" href="#">Last 30 days</a>
+                          <a class="dropdown-item" href="#">Last 3 months</a>
+                        </div> -->
+                      </div>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-baseline">
+                    <div class="h1 mb-3 me-2" id="countActive"></div>
+                  </div>
+                </div>
+                <div id="chart-actives" class="chart-sm"></div>
+              </div>
+            </div>
+            <div class="col-sm-4 col-lg-3">
+              <div class="input-group">
+                <input type="text" class="form-control" id="comm-name" placeholder="请输入小区名">
+                <button class="btn" type="button" id="btn-search">Go!</button>
+              </div>
+            </div>
+            <div class="col-sm-4 col-lg-6">
+              <div class="btn-group" id="updateDaysBtnGroup">
+                <button type="button" class="btn btn-primary" data-item="-1">全部</button>
+                <button type="button" class="btn" data-item="0">今天</button>
+                <button type="button" class="btn" data-item="1">昨天</button>
+                <button type="button" class="btn" data-item="7">7天前</button>
+                <button type="button" class="btn" data-item="15">15天前</button>
+                <button type="button" class="btn" data-item="30">30天前</button>
+              </div>
+            </div>
+            <div class="col-sm-4 col-lg-3 p-2 text-muted">
+              <div>数据来源于网络，保存在本地，仅供参考</div>
+            </div>
+            <div class="col-12">
+              <div class="card">
+                <div class="card-header">
+                  <h3 class="card-title">云同步</h3>
+                  <div class="ms-auto">
+                    <span id="sync-dirty" class="badge bg-secondary">未同步</span>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <div class="row g-3 align-items-end">
+                    <div class="col-md-5">
+                      <label class="form-label" for="sync-endpoint">Worker 地址</label>
+                      <input type="url" class="form-control" id="sync-endpoint" placeholder="https://zhaofang-sync-api.ryenxx-cloudflare.workers.dev">
+                    </div>
+                    <div class="col-md-3">
+                      <label class="form-label" for="sync-token">同步密钥</label>
+                      <input type="password" class="form-control" id="sync-token" autocomplete="off">
+                    </div>
+                    <div class="col-md-2">
+                      <label class="form-check mb-2">
+                        <input class="form-check-input" type="checkbox" id="sync-auto">
+                        <span class="form-check-label">自动同步</span>
+                      </label>
+                    </div>
+                    <div class="col-md-2">
+                      <div class="btn-list justify-content-md-end">
+                        <button type="button" class="btn" id="sync-save">保存</button>
+                        <button type="button" class="btn btn-primary" id="sync-now">立即同步</button>
+                        <button type="button" class="btn" id="sync-refresh">刷新</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row g-3 mt-2 text-muted">
+                    <div class="col-md-4">本地：<span id="sync-local-stats"></span></div>
+                    <div class="col-md-4">上次同步：<span id="sync-last"></span></div>
+                    <div class="col-md-4">设备：<span id="sync-device"></span></div>
+                  </div>
+                  <div class="mt-2" id="sync-message"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-body">
+        <div class="container-xl">
+          <div class="row row-cards">
+            <div id="result" class="col-12">
+              <div class="card">
+                <div id="forscrolling" class="table-responsive">
+                </div>
+                <div id="card-footer" class="card-footer d-flex align-items-center">
+                  <ul id="page-footer"></ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="resultEmpty" class="container-xl d-flex flex-column justify-content-center"></div>
+      </div>
+    </div>
+  </div>
+  <script src='/js/t/jquery.min.js'></script>
+  <script src="/js/t/pinyin-pro.js"></script>
+  <script src='/js/t/date-zh-CN.js'></script>
+  <script src='/js/t/bootstrap-paginator.js'></script>
+  <script src='tabler.min.js' defer></script>
+  <script src='demo.js' defer></script>
+  <script src='scrollcp.js'></script>
+  <script src='sync-settings.js'></script>
+</body>
+
+</html>

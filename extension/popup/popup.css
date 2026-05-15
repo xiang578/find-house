@@ -1,0 +1,66 @@
+body {
+    font-family: 'Lucida Grande', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    padding: 0px;
+    font-size: 15px;
+}
+
+.container {
+    position: relative;
+    width: 200px;
+}
+
+.hidden {display:none;}
+
+.alipay-c {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px;
+    width: 200px;
+}
+
+/* List */
+ul {
+    /* counter-reset: index; */
+    padding: 0;
+    max-width: 200px;
+}
+
+/* List element */
+li {
+    /* counter-increment: index; */
+    display: flex;
+    align-items: center;
+    padding: 5px 0;
+    box-sizing: border-box;
+}
+
+/* Element counter */
+/* li::before {
+    content: counters(index, ".", decimal-leading-zero);
+    content: "";
+    font-size: 1.5rem;
+    text-align: right;
+    font-weight: bold;
+    min-width: 10px;
+    padding-right: 5px;
+    font-variant-numeric: tabular-nums;
+    align-self: flex-start;
+    background-image: linear-gradient(to bottom, aquamarine, orangered);
+    background-attachment: fixed;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+} */
+
+/* Element separation */
+li+li {
+    border-top: 1px solid rgba(232, 232, 232, 1);
+}
+
+li:hover {
+    background-color: #eeeeee;
+    cursor: pointer;
+}
+
+.icon{
+    width: 20px;height: 20px;padding: 4px;
+}
